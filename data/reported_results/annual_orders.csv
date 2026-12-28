@@ -1,0 +1,4 @@
+year,orders,unique_customers,coverage
+2016,329,326,partial
+2017,45101,43713,not flagged partial in original notebook
+2018,54011,52749,partial

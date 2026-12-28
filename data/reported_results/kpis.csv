@@ -1,0 +1,11 @@
+metric,value,unit,scope
+orders,99441,count,all source order rows
+line_items,112650,count,all source item rows
+datasets,9,count,all imported datasets
+paid_customers,96095,count,unique buyers with payment records
+average_paid_order,160.99,BRL,orders with payment records
+delivered_pct,97.02,percent,orders marked delivered
+jan_2018_orders,7269,count,orders purchased January 2018
+jan_2018_five_star_orders,4077,count,orders purchased January 2018 with at least one five-star review
+jan_2018_five_star_pct,56.09,percent,all orders purchased January 2018
+credit_card_leading_categories,73,count,categories ranked by distinct orders per payment type
